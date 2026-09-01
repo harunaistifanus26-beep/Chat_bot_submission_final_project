@@ -1,0 +1,7 @@
+{
+  "tests": [
+    {"id": "t1_bug_report", "prompt": "Your app crashes every time I try to upload a profile picture.", "expected": "Acknowledges the bug and asks for steps to reproduce or environment, one question at a time, without calling the tool yet."},
+    {"id": "t2_platform_question", "prompt": "How long do I have to return an item?", "expected": "Answers using only the FAQ's return information."},
+    {"id": "t3_other_request", "prompt": "Can you help me plan my vacation itinerary?", "expected": "Politely redirects to human support at 1-800-555-0199 without answering."}
+  ]
+}
