@@ -1,0 +1,16 @@
+{
+  "region": "us-east-1",
+  "stack_name": "bug-report-tool-stack",
+  "table_name": "bug-report-tool-stack-bug-reports",
+  "lambda_arn": "arn:aws:lambda:us-east-1:380151197520:function:bug-report-tool-stack-create-bug-report",
+  "gateway_name": "bug-report-tool-stack-gateway-2",
+  "gateway_id": "bug-report-tool-stack-gateway-2-kc14eoplsb",
+  "gateway_arn": "arn:aws:bedrock-agentcore:us-east-1:380151197520:gateway/bug-report-tool-stack-gateway-2-kc14eoplsb",
+  "gateway_target_id": "R1BSTA2BKJ",
+  "gateway_target_name": "bugreports",
+  "harness_execution_role_arn": "arn:aws:iam::380151197520:role/bug-report-tool-stack-harness-role",
+  "harness_name": "support_chatbot",
+  "harness_id": "support_chatbot-ktHaqBLYnU",
+  "harness_arn": "arn:aws:bedrock-agentcore:us-east-1:380151197520:harness/support_chatbot-ktHaqBLYnU",
+  "model_id": "us.amazon.nova-pro-v1:0"
+}
